@@ -1,0 +1,80 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+body{
+    background-color: azure;
+}
+.card{
+    width: 90%;
+    max-width: 470px;
+    background: linear-gradient(135deg, #00feba, #5b548a);
+    color: white;
+    margin: 100px auto 0;
+    border-radius: 20px;
+    padding: 40px 35px;
+    text-align: center;
+
+}
+.search{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.search input{
+    border: none;
+    outline: none;
+    padding:10px 15px;
+    border-radius: 20px;
+    font-size: 18px;
+    color: white;
+    background-color: rgb(196, 196, 196);
+}
+input::placeholder{
+    color: white;
+}
+.search button{
+    border: none;
+    width: 60px;
+    height: 60px;
+    padding: 20px;
+    background-color: white;
+    border-radius: 50%;
+}
+.search button img{
+    width: 20px;
+    height: 22px;
+}
+.weather-icon{
+    width: 170px;
+    margin-top: 30px;
+}
+.weather h1{
+    font-size: 80px;
+    font-weight: 500px;
+}
+.weather h2{
+    font: 45px;
+    font-weight: 500px; ;
+    margin-top: -10px;
+}
+.details{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.wind img{
+ width: 50px;
+}
+p{
+    font-size: 25px;
+}
+.error{
+    text-align: left;
+    margin-left: 10px;
+    font-size: 14px;
+    margin-top: 10px;
+    display: none;
+}
